@@ -1,0 +1,17 @@
+{
+  "id": "codriver",
+  "name": "CoDriver",
+  "author": "betjal",
+  "version": "0.1.0",
+  "description": "Driver assistant: stop announcements by speech synthesis for every map and bus, passengers by time of day in % of the map, livery change while driving, preheating, traffic planner, driver statistics, variable inspector. Unofficial; speech and livery list need full access.",
+  "license": "MIT",
+  "tags": [
+    "driving",
+    "announcements",
+    "passengers",
+    "statistics",
+    "tools"
+  ],
+  "homepage": "https://github.com/betjal/openomsi_codriver",
+  "min_game": "0.3.36"
+}

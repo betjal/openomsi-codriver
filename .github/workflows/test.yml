@@ -1,0 +1,47 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lua 5.4 and lupa
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.4
+          pip install lupa
+
+      - name: Syntax check (as the openOMSI plugin catalog does)
+        run: |
+          for f in codriver/*.lua; do luac5.4 -p "$f"; done
+
+      - name: Check plugin.json
+        run: |
+          python3 - <<'PY'
+          import json, re, os
+          p = json.load(open("codriver/plugin.json", encoding="utf-8"))
+          for k in ("id", "name", "author", "version", "description", "license"):
+              assert p.get(k), "plugin.json: " + k + " is missing"
+          assert re.fullmatch(r"[a-z0-9][a-z0-9-]{1,39}", p["id"]), "bad id"
+          assert re.fullmatch(r"\d+\.\d+\.\d+", p["version"]), "version must be MAJOR.MINOR.PATCH"
+          assert len(p["description"]) <= 300, "description longer than 300 characters"
+          ok = {".lua", ".json", ".txt", ".md", ".csv", ".png", ".jpg", ".ogg", ".wav", ".ttf", ".otf"}
+          for root, _, files in os.walk("codriver"):
+              for f in files:
+                  ext = os.path.splitext(f)[1].lower()
+                  assert ext in ok, "file type not allowed in the catalog: " + os.path.join(root, f)
+                  assert os.path.getsize(os.path.join(root, f)) <= 2 * 1024 * 1024, "file over 2 MB: " + f
+          print("plugin.json ok, version", p["version"])
+          PY
+
+      - name: Simulated trip (Windows, macOS, Linux, without full access)
+        run: |
+          python3 tests/run_test.py windows full
+          python3 tests/run_test.py macos full
+          python3 tests/run_test.py linux full
+          python3 tests/run_test.py windows none

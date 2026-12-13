@@ -1,11 +1,15 @@
-# Daten, die das Plugin beim Spielen anlegt (Statistik, Ansagen, Einstellungen)
+# Data the plugin writes while you play (statistics, generated announcements, settings)
 codriver/data/
 data/
 
-# Gepackte Versionen gehören in die Releases, nicht ins Repository
+# openOMSI's API registry, fetched by the tests (it belongs to openOMSI, AGPL-3.0)
+tests/plugin-api.json
+
+# Packed builds belong in Releases, not in the repository
 *.zip
 
-# System- und Editordateien
+# Python, system and editor files
+__pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
