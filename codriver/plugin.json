@@ -12,6 +12,6 @@
     "statistics",
     "tools"
   ],
-  "homepage": "https://github.com/betjal/openomsi_codriver",
+  "homepage": "https://github.com/betjal/openomsi-codriver",
   "min_game": "0.3.36"
 }

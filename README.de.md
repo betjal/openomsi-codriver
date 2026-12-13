@@ -2,7 +2,7 @@
 
 [English](README.md) · **Deutsch**
 
-![Tests](https://github.com/betjal/openomsi_codriver/actions/workflows/test.yml/badge.svg)
+![Tests](https://github.com/betjal/openomsi-codriver/actions/workflows/test.yml/badge.svg)
 
 CoDriver bringt die Funktionen der OMSI-2-Erweiterung AUXI nach openOMSI. Es ist ein Lua-Plugin
 und nutzt nur die offizielle Plugin-Schnittstelle von openOMSI. Es läuft auf Windows, macOS und Linux.
@@ -41,7 +41,7 @@ und genau das macht CoDriver.
 ## Installation
 
 1. Im openOMSI-Launcher unter **Einstellungen → Allgemein** den Schalter **Disable plugins** ausschalten.
-2. Unter [Releases](https://github.com/betjal/openomsi_codriver/releases) die neueste `CoDriver-x.y.z.zip`
+2. Unter [Releases](https://github.com/betjal/openomsi-codriver/releases) die neueste `CoDriver-x.y.z.zip`
    herunterladen und in den Ordner `plugins` von openOMSI entpacken (Launcher → **Plugins** → **Plugins folder**).
    Danach liegt dort `plugins/codriver/main.lua`. Alternativ den Ordner `codriver` aus diesem Repository kopieren.
 3. Spiel starten. openOMSI fragt einmal in einem eigenen Fenster, ob CoDriver **Vollzugriff** bekommen darf (siehe unten).

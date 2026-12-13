@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](README.de.md)
 
-![Tests](https://github.com/betjal/openomsi_codriver/actions/workflows/test.yml/badge.svg)
+![Tests](https://github.com/betjal/openomsi-codriver/actions/workflows/test.yml/badge.svg)
 
 CoDriver is a Lua plugin for [openOMSI](https://github.com/openOMSI-org/openOMSI). It adds stop announcements by
 speech synthesis for every map and bus, passengers by time of day, livery changes while driving, preheating, a
@@ -40,7 +40,7 @@ through openOMSI's own plugin API.
 ## Installation
 
 1. In the openOMSI launcher, open **Settings → General** and switch off **Disable plugins**.
-2. Download the latest `CoDriver-x.y.z.zip` from [Releases](https://github.com/betjal/openomsi_codriver/releases)
+2. Download the latest `CoDriver-x.y.z.zip` from [Releases](https://github.com/betjal/openomsi-codriver/releases)
    and unpack it into openOMSI's `plugins` folder (launcher → **Plugins** → **Plugins folder**), so that
    `plugins/codriver/main.lua` exists. Or copy the `codriver` folder of this repository there.
 3. Start the game. openOMSI asks once, in its own window, whether CoDriver may have **full access** (see below).

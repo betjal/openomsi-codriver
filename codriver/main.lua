@@ -1,6 +1,6 @@
 --@full_access
 -- CoDriver - driver assistant for openOMSI (unofficial)
--- https://github.com/betjal/openomsi_codriver - MIT licence
+-- https://github.com/betjal/openomsi-codriver - MIT licence
 --
 -- Stop announcements by speech synthesis for every map and bus, an AI planner for traffic and
 -- passengers by weekday and hour, driver statistics per map and date, temperature control and
