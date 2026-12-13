@@ -1,0 +1,13 @@
+# Daten, die das Plugin beim Spielen anlegt (Statistik, Ansagen, Einstellungen)
+codriver/data/
+data/
+
+# Gepackte Versionen gehören in die Releases, nicht ins Repository
+*.zip
+
+# System- und Editordateien
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
